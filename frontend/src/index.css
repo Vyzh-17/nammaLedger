@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-canvas: #faf8f5;
+    --bg-card: #ffffff;
+    --border-subtle: #e7e5e4;
+  }
+
+  .dark {
+    --bg-canvas: #141416;
+    --bg-card: #1c1c20;
+    --border-subtle: #2c2c32;
+  }
+
+  body {
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    line-height: 1.5;
+  }
+
+  input,
+  select,
+  textarea {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8B1E3F]/30 focus-visible:border-[#8B1E3F];
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
